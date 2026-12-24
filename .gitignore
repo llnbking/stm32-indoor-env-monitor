@@ -1,21 +1,27 @@
-# 依赖目录
-node_modules/
+# 个人资料（不上传）
+.workbuddy/
+output/
+从零复现流程.md
+室内环境监测系统-项目描述与面试资料库.docx
 
-# 构建产物
-unpackage/
-
-# HBuilderX配置
-.hbuilderx/
-
-# 缓存文件
-*.log
-.DS_Store
-Thumbs.db
-
-# IDE配置
-.vscode/
-.idea/
-
-# 证书文件
-*.keystore
-certini
+# 构建产物与依赖
+APP程序/**/node_modules/
+APP程序/**/unpackage/
+APP程序/**/.hbuilderx/
+单片机程序/MDK-ARM/FreeRTOS_Demo/
+单片机程序/MDK-ARM/DebugConfig/
+单片机程序/MDK-ARM/RTE/
+单片机程序/MDK-ARM/*.uvguix.*
+单片机程序/MDK-ARM/*.scvd
+单片机程序/MDK-ARM/*.lst
+*.bak
+*.Bak
+*.o
+*.d
+*.crf
+*.dep
+*.lnp
+*.map
+*.htm
+*.axf
+*.hex
