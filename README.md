@@ -1,6 +1,12 @@
 # 基于 STM32 的室内环境监测与远程控制系统
 
 STM32F103C8T6 + FreeRTOS + ESP8266 + MQTT + uni-app 的室内环境监测 Demo。
+
+仓库地址：<https://github.com/llnbking/stm32-indoor-env-monitor>
+
+```bash
+git clone https://github.com/llnbking/stm32-indoor-env-monitor.git
+```
 采集温湿度、酒精、空气质量、粉尘、火焰六类环境量，OLED 本地显示，经 WiFi 以 MQTT 上报；
 配套 uni-app 安卓端支持实时查看、历史曲线、阈值配置、远程控制与视频监控，异常时板载声光报警。
 
